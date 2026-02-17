@@ -45,6 +45,7 @@
 - **Hash Alvo:** O hash completo que você deseja quebrar.
 - **Salt:** O prefixo do hash (ex: `$1$salt$` para MD5 ou `$y$salt$` para Yescrypt).
 <br>
+
 > **Dica:** Em sistemas Linux modernos, você pode colar o **hash completo** no campo "Salt", pois a função `crypt` extrai automaticamente o salt e o algoritmo da string.
 
 ### Exemplo de Execução (MD5)
@@ -72,12 +73,12 @@ Testando: segredo...
 4. Compara o hash resultante com o hash alvo.
 5. Se coincidir o hash e salt da Wordlist com o valor fornecido, então encontramos a senha.
 
-### Demonstração
-1. 
-- ![Demonstração - MD5](assets/demo-md5.jpg)
+### 💻 Demonstração
+1.  Demonstração com hash MD5:
+![Demonstração - MD5](assets/demo-md5.jpg)
 
-2. 
-- ![Demonstração - YesCrypt](assets/demo-yescrypt.jpg)
+2. Demonstração com YesCrypt
+![Demonstração - YesCrypt](assets/demo-yescrypt.jpg)
 
 ---
 
@@ -86,4 +87,9 @@ Testando: segredo...
 - Este software foi desenvolvido para fins puramente educacionais e de pesquisa. O uso desta ferramenta contra sistemas que você não possui permissão explícita para testar além de antiético, é ilegal.
 - Utilize com responsabilidade.
 
+---
 
+## 👤 Autor
+- Feito por **Lucas Bragagnolo** 🛡️
+
+---
